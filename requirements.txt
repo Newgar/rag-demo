@@ -1,0 +1,9 @@
+chromadb
+openai
+python-docx
+fastapi
+uvicorn
+python-multipart
+python-jose[cryptography]
+llama-index
+pypdf
